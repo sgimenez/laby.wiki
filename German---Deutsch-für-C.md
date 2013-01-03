@@ -3,98 +3,98 @@
 ## Befehlsübersicht
 
 ### void links();
-Aufruf:
-**links();**
+**Aufruf:**
+**_links();_**
 
-Beschreibung:
+**Beschreibung:**
 Die Ameise dreht sich nach links.
 
-Rückgabewert:
+**Rückgabewert:**
 Keiner
 
 
 ***
 ### void rechts();
-Aufruf:
-**rechts();**
+**Aufruf:**
+**_rechts();_**
 
-Beschreibung:
+**Beschreibung:**
 Die Ameise dreht sich nach rechts.
 
-Rückgabewert:
+**Rückgabewert:**
 Keiner
 
 ***
 ### void vorwarts();
-Aufruf:
-**vorwarts();**
+**Aufruf:**
+**_vorwarts();_**
 
-Beschreibung:
+**Beschreibung:**
 Die Ameise geht Feld nach vorne, wenn es möglich ist.
 
-Rückgabewert:
+**Rückgabewert:**
 Keiner
 
 ***
 ### void aufheben();
-Aufruf:
-**aufheben();**
+**Aufruf:**
+**_aufheben();_**
 
-Beschreibung:
+**Beschreibung:**
 Die Ameise hebt einen Stein auf, wenn er direkt vor ihr liegt.
 
-Rückgabewert:
+**Rückgabewert:**
 Keiner
 
 ***
 ### void ablegen();
-Aufruf:
-**ablegen();**
+**Aufruf:**
+**_ablegen();_**
 
-Beschreibung:
+**Beschreibung:**
 Die Ameise legt denn Stein ab, wenn das Feld vor ihr frei ist.
 
-Rückgabewert:
+**Rückgabewert:**
 Keiner
 
-Weiter Infos:
+**Weiter Infos:**
 Ist auf dem Feld vor der Ameise ein großes Spinnennetz, wird diese zerstört. Wenn der Stein wieder angehoben wird, kann auf das Feld ohne Gefahr betreten werden.
 
 ***
 ### void entkommen();
-Aufruf:
-**entkommen();**
+**Aufruf:**
+**_entkommen();_**
 
-Beschreibung:
+**Beschreibung:**
 Die Ameise benutzt die Tür die direkt vor ihr sein muss, um den Raum zu verlassen.
 
-Rückgabewert:
+**Rückgabewert:**
 Keiner
 
-Weiter Infos:
+**Weiter Infos:**
 Sie darf dabei aber keinen Stein tragen.
 
 ***
 ### void sage();
-Aufruf:
-**sage(char*);**
+**Aufruf:**
+**_sage(char*);_**
 z.B.: sage("Hallo Spieler.");
 
-Beschreibung:
+**Beschreibung:**
 Gibt den übergebenen String aus und hängt immer einen Zeilenumbruch (\n) an.
 
-Rückgabewert:
+**Rückgabewert:**
 Keiner
 
 ***
 ### schau();
-Aufruf:
-**schau();**
+**Aufruf:**
+**_schau();_**
 
-Beschreibung:
+**Beschreibung:**
 Die Ameise schaut auf das Feld vor sich.
 
-Rückgabewert:
+**Rückgabewert:**
   Leer
   Wand
   Stein
@@ -102,7 +102,7 @@ Rückgabewert:
   Ausgang
   Unbekannt
   
-Weiter Infos:
+**Weiter Infos:**
   Kleines Netz wird als Leer erkannt.
   Gebrochene Steine werden als Leer erkannt.
 
