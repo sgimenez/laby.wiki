@@ -13,17 +13,7 @@ el texto:
 
 ![texto](http://images.4chan.org/g/src/1368465313002.png)
 
-title:
-text Algorithms
-en_US.UTF-8 Algorithms
-es_ES.UTF-8 Algoritmos
-fr_FR.UTF-8 Algorithmes
- 
-comment:
-text Just algorithms.
-en_US.UTF-8 Just algorithms.
-es_ES.UTF-8 Son solo algoritmos.
-fr_FR.UTF-8 Petits algorithmes.
+
 
 
 mostrará el mapa![mapa](http://images.4chan.org/g/src/1368464768159.png)
