@@ -24,8 +24,11 @@ el texto:
 mostrará el mapa![mapa](http://images.4chan.org/g/src/1368464768159.png)
 ahora solo basta añadir titulo y un comentario a tu mapa
 el titulo se define escribiendo
+
 tittle:
+
 text[dos tabuladores][titulo en ingles]
 
 ahora escribir las traducciónes
+
 [dodigo de idioma][tabulador][traducción]
