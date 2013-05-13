@@ -1,3 +1,7 @@
 Welcome to the laby wiki!
 
-Here is the [german](https://github.com/sgimenez/laby/wiki/German---Deutsch-f%C3%BCr-C) page.
+Here are small tutorials:
+ * [German for C — Deutsch für C](German---Deutsch-für-C)
+ * add here your tutorial contributions…
+
+You can also find a list of [user-contributed levels](user-contributed-levels).
