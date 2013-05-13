@@ -11,17 +11,7 @@ todos estos caracteres deberán ir separados por un espacio.
 veamos un ejemplo.
 el texto:
 
-
-map:
-o o o o o o o o o o o o o o o o o o o o o
-
-o → r . W . r . W . r . W . r . W . r . o
-
-o o o o o o o o o o o o o o o o o o o . o
-
-o x . w w w w w w w w . . w w w w w w . o
-
-o o o o o o o o o o o o o o o o o o o o o
+![texto](http://images.4chan.org/g/src/1368465313002.png)
 
 title:
 text Algorithms
