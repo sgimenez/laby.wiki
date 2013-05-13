@@ -1,10 +1,15 @@
 lo primero que hay que hacer es diseñar el mapa, ya diseñado nuestro mapa, habrá que escribirlo en el computador.
 nuestro nivel se diseñará en tu editor de textos preferido. para definir el mapa se deberá escribir "map:" y usar los caracteres 
 o    para indicar un muro
+
 w    para indicar una telaraña
+
 .    para indicar una casilla vacía
+
 r    para indicar una roca
+
 R    para indicar una posible roca
+
 → ↑ ← ↓    para indicar donde y en que dirección aparecerá la hormiga
 
 todos estos caracteres deberán ir separados por un espacio.
