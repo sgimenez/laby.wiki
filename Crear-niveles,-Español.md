@@ -14,9 +14,13 @@ el texto:
 
 map:
 o o o o o o o o o o o o o o o o o o o o o
+
 o → r . W . r . W . r . W . r . W . r . o
+
 o o o o o o o o o o o o o o o o o o o . o
+
 o x . w w w w w w w w . . w w w w w w . o
+
 o o o o o o o o o o o o o o o o o o o o o
 
 title:
