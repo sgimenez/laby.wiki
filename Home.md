@@ -6,4 +6,6 @@ Here are small tutorials:
 
 You can also find a list of user-contributed levels:
 
- * [Algoritmos](wiki/level-Algorithms.laby) by [isai617](/isai617)
+ * [Algoritmos](http://gist.github.com/sgimenez/5567746) by [isai617](/isai617)
+
+
