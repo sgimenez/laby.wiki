@@ -2,7 +2,8 @@
 
 ## Befehlsübersicht
 
-### void links();
+    void links();
+
 **Aufruf:**
 **_links();_**
 
@@ -14,7 +15,9 @@ Keiner
 
 
 ***
-### void rechts();
+
+    void rechts();
+
 **Aufruf:**
 **_rechts();_**
 
@@ -25,7 +28,9 @@ Die Ameise dreht sich nach rechts.
 Keiner
 
 ***
-### void vorwarts();
+
+    void vorwarts();
+
 **Aufruf:**
 **_vorwarts();_**
 
@@ -36,7 +41,9 @@ Die Ameise geht Feld nach vorne, wenn es möglich ist.
 Keiner
 
 ***
-### void aufheben();
+
+    void aufheben();
+
 **Aufruf:**
 **_aufheben();_**
 
@@ -47,7 +54,8 @@ Die Ameise hebt einen Stein auf, wenn er direkt vor ihr liegt.
 Keiner
 
 ***
-### void ablegen();
+    void ablegen();
+
 **Aufruf:**
 **_ablegen();_**
 
@@ -61,7 +69,9 @@ Keiner
 Ist auf dem Feld vor der Ameise ein großes Spinnennetz, wird diese zerstört. Wenn der Stein wieder angehoben wird, kann auf das Feld ohne Gefahr betreten werden.
 
 ***
-### void entkommen();
+
+    void entkommen();
+
 **Aufruf:**
 **_entkommen();_**
 
@@ -75,7 +85,9 @@ Keiner
 Sie darf dabei aber keinen Stein tragen.
 
 ***
-### void sage();
+
+    void sage();
+
 **Aufruf:**
 **_sage(char*);_**
 z.B.: sage("Hallo Spieler.");
@@ -87,7 +99,9 @@ Gibt den übergebenen String aus und hängt immer einen Zeilenumbruch (\n) an.
 Keiner
 
 ***
-### schau();
+
+    schau();
+
 **Aufruf:**
 **_schau();_**
 
