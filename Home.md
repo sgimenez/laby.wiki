@@ -2,6 +2,7 @@ Welcome to the laby wiki!
 
 Here are small tutorials:
  * [German for C — Deutsch für C](wiki/German---Deutsch-für-C)
+ * [English for Java](wiki/English-for-Java)
  * add here your tutorial contributions…
 
 You can also find a list of user-contributed levels:
@@ -11,4 +12,3 @@ You can also find a list of user-contributed levels:
  * [The Rocky horror show](https://gist.github.com/AmitAmely/6564062) by [AmitAmely](/AmitAmely)
  * [Clean the cobwebs](https://gist.github.com/AmitAmely/6564066) by [AmitAmely](/AmitAmely)
  * [The room of secrets](https://gist.github.com/AmitAmely/6564073) by [AmitAmely](/AmitAmely)
-
