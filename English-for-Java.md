@@ -97,10 +97,10 @@ None
 
 ***
 
-   Tile look();
+    Tile look();
 
 **Call:**
-**_look();_**
+**_Tile tile = look();_**
 
 **Description:**
 The ant looks at the tile ahead.
