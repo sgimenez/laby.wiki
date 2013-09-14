@@ -100,12 +100,12 @@ None
    Tile look();
 
 **Call:**
-**_Tile tile = look();_**
+**_look();_**
 
 **Description:**
 The ant looks at the tile ahead.
 
-**Return value:**
+**Return value:** _Tile_
   
 * When looking on an empty tile, on a small web or on rubble, the return value is _Void_.
 * When looking on a wall, the return value is _Wall_.
