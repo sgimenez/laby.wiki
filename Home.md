@@ -12,8 +12,3 @@ You can also find a list of user-contributed levels:
  * [Clean the cobwebs](https://gist.github.com/AmitAmely/6564066) by [AmitAmely](/AmitAmely)
  * [The room of secrets](https://gist.github.com/AmitAmely/6564073) by [AmitAmely](/AmitAmely)
 
-
-
-
-https://github.com/AmitAmely
-
