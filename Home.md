@@ -6,4 +6,5 @@ Here are small tutorials:
  * add here your tutorial contributions…
 
 You can also find a list of user-contributed levels here:
+
 [User contributed levels](wiki/User-contributed-levels)
