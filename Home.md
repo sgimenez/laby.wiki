@@ -11,7 +11,7 @@ You can also find a list of user-contributed levels:
  * [The big labyrinth](https://gist.github.com/AmitAmely/6564040) by [AmitAmely](/AmitAmely)
  * [The Rocky horror show](https://gist.github.com/AmitAmely/6564062) by [AmitAmely](/AmitAmely)
  * [Clean the cobwebs](https://gist.github.com/AmitAmely/6564066) by [AmitAmely](/AmitAmely)
- * [The room of secrets](https://gist.github.com/AmitAmely/6564073) by [AmitAmely](/AmitAmely)
+ * [The chamber of secrets](https://gist.github.com/AmitAmely/6564073) by [AmitAmely](/AmitAmely)
  * [Chaos](https://gist.github.com/AmitAmely/6643061) by [AmitAmely](/AmitAmely)
  * [Rubble rubble](https://gist.github.com/AmitAmely/6643040) by [AmitAmely](/AmitAmely)
  * [Arachnophobia](https://gist.github.com/AmitAmely/6643078) by [AmitAmely](/AmitAmely)
