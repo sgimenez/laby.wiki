@@ -9,6 +9,4 @@ You can also find a list of user-contributed levels:
  * [Algoritmos](http://gist.github.com/sgimenez/5567746) by [isai617](/isai617)
  * [6 Levels for advanced programmers](https://gist.github.com/AmitAmely/6564073/download) by [AmitAmely](/AmitAmely)
 
-After extracting the laby files under some temporary folder, move them to the folder _/usr/share/laby/levels_ and start/restart Laby.
-
-**Note!** Accessing _/usr/share/laby/levels_ requires root permission.
+After extracting the laby files under some temporary folder, move them to the folder _/usr/share/laby/levels_ and start/restart Laby. Be aware that accessing _/usr/share/laby/levels_ requires root permission.
