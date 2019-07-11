@@ -9,6 +9,6 @@ Here are small tutorials:
 You can also find a list of user-contributed levels:
  * [Algoritmos](http://gist.github.com/sgimenez/5567746) by [isai617](/isai617)
  * [6 Levels for advanced programmers](https://gist.github.com/AmitAmely/6564073/download) by [AmitAmely](/AmitAmely)
- * [7 levels created by children from 6 to 9 years old.](https://github.com/ClemenceARLAC/Laby/raw/master/mercredi_decouverte.zip) by children from Mérignac, France.
+ * [8 levels created by children from 6 to 9 years old.](https://github.com/ClemenceARLAC/Laby/raw/master/mercredi_decouverte.zip) by children from Mérignac, France.
 
 After extracting the laby files under some temporary folder, move them to the folder _${HOME}/.config/laby/levels_ or _/usr/share/laby/levels_ and start/restart Laby. Be aware that accessing _/usr/share/laby/levels_ requires root permission.
