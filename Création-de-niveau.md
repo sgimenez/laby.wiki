@@ -15,15 +15,13 @@ o → les murs
 
 x → la porte 
 
-w → une Toile
+w → une Toile / pour avoir 2 toiles une grande et une petite qui s'échange les places aléatoirement il faut mettre 2 W 
 
 r → un rocher
 
 ←↑→↓ : indique la position de la fourmi 
 
-Si on mets deux toiles, l'une sera grande, l'autre petite de manière aléatoire.
-
 Dans la carte il y a un espace entre chaque caractère 
 
-Si la carte n'est pas un rectangle, il faut remplir les cases extérieures vide par des murs sinon la carte bug.
+Si la carte n'est pas un rectangle, il faut remplir les cases extérieures vide par des o ou des . sinon la carte bug.
 
